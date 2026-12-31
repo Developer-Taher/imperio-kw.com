@@ -3,3 +3,4 @@ Allow: /
 
 Sitemap: https://imperio-kw.com/sitemap-index.xml
 Sitemap: https://imperio-kw.com/mobile/sitemap-index.xml
+Sitemap: https://imperio-kw.com/auto/sitemap-index.xml
