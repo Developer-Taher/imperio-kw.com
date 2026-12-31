@@ -1,0 +1,1 @@
+var e=e=>(10-[...e.slice(0,14)].reduce((e,t,n)=>{let r=+t*(n%2?2:1);return e+(r>9?r-9:r)},0)%10)%10;export{e as t};
